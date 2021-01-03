@@ -11,5 +11,10 @@ main, doc,  front, api, UML_Diagram.
 * in branch "api" you can see: application programming interface.
 * in branch "UML_Diagram" you can see: Diagrams
 
+## Technologies
+ * Balsamiq, Adobe XD
+*  Html, Css, Sass,Bootstrap , Js, Owl, Jquery
+*  PHP, PHPUnit, MySQL, Postman, Xampp
+*  Git, Trello
 
 This play store has been written since November2020.
