@@ -1,0 +1,15 @@
+# Welcome to the phoenix wiki!     ![](image\logo@2x.png)
+## what is phoenix?
+Phoenix is An Android play store that you can see the categories, information of each app, information of similar app,...
+
+## We have 5 branches:
+main, doc,  front, api, UML_Diagram.
+
+>> in branch "main" you can see: data. 
+>> in branch "doc" you can see: Documentations.
+>> in branch "front" you can see: Source code.
+>> in branch "api" you can see: application programming interface.
+>> in branch "UML_Diagram" you can see: Diagrams
+
+
+This play store has been written since November2020.
