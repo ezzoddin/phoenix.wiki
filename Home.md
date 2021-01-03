@@ -5,11 +5,11 @@ Phoenix is An Android play store that you can see the categories, information of
 ### We have 5 branches:
 main, doc,  front, api, UML_Diagram.
 
-in branch "main" you can see: data. 
-in branch "doc" you can see: Documentations.
-in branch "front" you can see: Source code.
-in branch "api" you can see: application programming interface.
-in branch "UML_Diagram" you can see: Diagrams
+* 1. 1. in branch "main" you can see: data. 
+* 1. 1. in branch "doc" you can see: Documentations.
+* 1. 1. in branch "front" you can see: Source code.
+* 1. 1. in branch "api" you can see: application programming interface.
+* 1. 1. in branch "UML_Diagram" you can see: Diagrams
 
 
 This play store has been written since November2020.
