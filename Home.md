@@ -2,7 +2,7 @@
 ## what is phoenix?
 Phoenix is An Android play store that you can see the categories, information of each app, information of similar app,...
 
-## We have 5 branches:
+### We have 5 branches:
 main, doc,  front, api, UML_Diagram.
 
 in branch "main" you can see: data. 
