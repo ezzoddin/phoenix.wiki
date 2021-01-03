@@ -1,4 +1,4 @@
-# Welcome to the phoenix wiki!     ![](image\logo@2x.png)
+# Welcome to the phoenix wiki!     ![](E:\uni\narmafzar\github\phoenix\image\logo@2x.png)
 ## what is phoenix?
 Phoenix is An Android play store that you can see the categories, information of each app, information of similar app,...
 
